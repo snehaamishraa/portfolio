@@ -57,7 +57,7 @@ PROJECT LOGOS (pulled from each project's website favicon, never local):
   Primary src: https://www.google.com/s2/favicons?domain=DOMAIN&sz=128
   On error, 2nd src: https://icons.duckduckgo.com/ip3/DOMAIN.ico
   On second error: remove the <img> and show a monogram (see .logo-tile.mono).
-  Domains: JetMail → jetmail.si | EasyReach → eazyreach.app | WABot → waboot.online | ColdPing → unknown (declare const COLDPING_DOMAIN = "" at the top of the script with a comment "set this to ColdPing's domain"; while empty, show the "CP" monogram immediately).
+  Domains: JetMail → jetmail.si | EasyReach → eazyreach.app | WABot → wabot.online | ColdPing → unknown (declare const COLDPING_DOMAIN = "" at the top of the script with a comment "set this to ColdPing's domain"; while empty, show the "CP" monogram immediately).
   The Resume Voice Agent uses AGENT_AVATAR as its logo.
 
 ==================================================
@@ -184,11 +184,11 @@ NOT a horizontal scroll. A full-width, full-height row of 5 vertical panels sepa
      p "Built the Local Business feature that helps users discover potential leads for sales and outreach — searching by business criteria, structured lead results in the UI, and the backend retrieval and data processing behind it."
      chips: Lead discovery · Search criteria · Data processing · Frontend UI
      link: "Visit site ↗" → https://eazyreach.app
-  3  logo-tile for waboot.online (monogram WB) — domain text "waboot.online"
+  3  logo-tile for wabot.online (monogram WB) — domain text "wabot.online"
      h3 "WABot" | sub "Payment Gateway & Transaction System"
      p "Developed and integrated WABot's payment system: transaction initiation, payment status handling, confirmation logic and a seamless frontend-to-backend payment experience."
      chips: Payment gateway · Transaction lifecycle · API integration
-     link: "Visit site ↗" → https://waboot.online
+     link: "Visit site ↗" → https://wabot.online
   4  logo-tile for COLDPING_DOMAIN (monogram CP) — domain text hidden when empty
      h3 "ColdPing" | sub "Microsoft OAuth 2.0 Authentication Integration"
      p "Implemented the Microsoft OAuth 2.0 flow so users can securely connect their Microsoft accounts — authorization handling, token management and the backend integration that powers email features."
